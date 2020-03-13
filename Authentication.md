@@ -7,3 +7,4 @@ Right now REST.NET support the following authentication types:
 ## IAuthentication
 Authnticator abstration objects are implementing the [IAuthentication](https://github.com/developer82/Rest.Net/blob/master/Rest.Net/Interfaces/IAuthentication.cs) interface. This interface includes only one method which receives the request from the `RestClient` and build the appropriate authentication headers.
 As an example, you could have a look at the  [BasicAuthenticator](https://github.com/developer82/Rest.Net/blob/master/Rest.Net/Authenticators/BasicAuthenticator.cs) and [OAuth2Authenticator](https://github.com/developer82/Rest.Net/blob/master/Rest.Net/Authenticators/OAuth2Authenticator.cs) implementations that come with REST.NET.
+If your application requires a special authentication, or one that is not yet supported by REST.NET you could implement your own using the `IAuthentication` interface.
